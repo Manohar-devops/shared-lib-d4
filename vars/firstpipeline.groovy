@@ -3,18 +3,24 @@
 
 import com.i27academy.builds.calculator
 
-// An instance of the class called Calculator is created.
+def call(Map pipelineparams) {  # call method will be accepting map named called pipeline as arguments
+    // An instance of the class called Calculator is created.
 
-Calculator calculator = new Calculator(this)
+    Calculator calculator = new Calculator(this)
 
-pipeline {
-    agent any
-    stages {
-        stage ("Addition Stage") {
-            steps {
-                script {
-                    echo "Printing sum of two numbers"
-                    Println calculator.add(3,6)
+    pipeline {
+        agent any
+        environment {
+            app_Name = "${pipelineparams.}"// this valuse should come from micro services
+        }
+        stages {
+            stage ("Addition Stage") {
+                steps {
+                    script {
+                        echo "Printing sum of two numbers"
+                        Println calculator.add(3,6)
+                        echo "Micro Service name is: ${app_Name}"
+                    }
                 }
             }
         }
