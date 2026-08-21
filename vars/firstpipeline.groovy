@@ -23,6 +23,11 @@ def call(Map pipelineparams) {  # call method will be accepting map named called
                     }
                 }
             }
+            stage ("Second Stage") {
+                steps {
+                    echo "Printing Second Stage"
+                }
+            }
         }
     }
 }
