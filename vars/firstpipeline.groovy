@@ -11,7 +11,7 @@ def call(Map pipelineparams) {  # call method will be accepting map named called
     pipeline {
         agent any
         environment {
-            app_Name = "${pipelineparams.}"// this valuse should come from micro services
+            app_Name = "${pipelineparams.APP_NAME}"// this valuse should come from micro services
         }
         stages {
             stage ("Addition Stage") {
@@ -19,7 +19,7 @@ def call(Map pipelineparams) {  # call method will be accepting map named called
                     script {
                         echo "Printing sum of two numbers"
                         Println calculator.add(3,6)
-                        echo "Micro Service name is: ${app_Name}"
+                        echo "Micro Service name is: ${APP_NAME}"
                     }
                 }
             }
