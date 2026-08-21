@@ -3,7 +3,7 @@
 
 import com.i27academy.builds.calculator
 
-// An instance of the class called Calculator is created
+// An instance of the class called Calculator is created.
 
 Calculator calculator = new Calculator(this)
 
