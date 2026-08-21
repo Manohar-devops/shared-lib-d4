@@ -11,7 +11,7 @@ def call(Map pipelineparams) {  # call method will be accepting map named called
     pipeline {
         agent any
         environment {
-            app_Name = "${pipelineparams.APP_NAME}"// this valuse should come from micro services
+            APP_NAME = "${pipelineparams.appName}"// this valuse should come from micro services
         }
         stages {
             stage ("Addition Stage") {
