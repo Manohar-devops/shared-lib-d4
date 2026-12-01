@@ -15,7 +15,7 @@ def add(firstnumber,secondnumber) {
 }
 
 // multiplication methods
-def add(firstnumber,secondnumber) {
+def mul(firstnumber,secondnumber) {
     // logical code
     return firstnumber*secondnumber
 }
