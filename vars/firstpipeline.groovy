@@ -4,8 +4,8 @@
 import com.i27academy.builds.Calculator
 
 def call(Map pipelineparams) {  # call method will be accepting map named called pipeline as arguments
+    
     // An instance of the class called Calculator is created.
-
     Calculator calculator = new Calculator(this)
 
     pipeline {
